@@ -4,7 +4,8 @@ import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import Image from "next/image";
 import Footer from "@/component/footer";
-import { Mail, PhoneCallIcon,MapPin,Github,Send,Linkedin } from "lucide-react";
+import { Mail, PhoneCallIcon,MapPin,Send } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 type FormData = {
   name: string;
@@ -167,7 +168,7 @@ export default function Contacts() {
                 rel="noopener noreferrer"
                 className="group relative p-3 rounded-full bg-green-900 dark:bg-gray-900 hover:bg-white transition duration-300"
               >
-                 <Linkedin
+                 <FaLinkedin
                   size={22}
                   className="text-gray-400 group-hover:text-black transition duration-300 group-hover:scale-110"
                 />
@@ -180,7 +181,7 @@ export default function Contacts() {
                 rel="noopener noreferrer"
                 className="group relative p-3 rounded-full bg-green-900 dark:bg-gray-900 hover:bg-white transition duration-300"
               >
-                <Github size={22}
+                <FaGithub size={22}
                   className="text-gray-400  group-hover:text-black transition duration-300 group-hover:scale-110"
                 />
                 {/* <Image src="/mami.png" alt="GitHub" width={40} height={40} /> */}

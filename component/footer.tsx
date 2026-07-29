@@ -1,6 +1,6 @@
 "use client";
-
-import { Github, Linkedin, Send } from "lucide-react";
+import { Send } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -58,7 +58,7 @@ export default function Footer() {
                 target="_blank"
                 className="group relative p-3 rounded-full bg-green-900 dark:bg-gray-900 hover:bg-white transition duration-300"
               >
-                <Github
+                <FaGithub
                   size={22}
                   className="text-gray-400 group-hover:text-black transition duration-300 group-hover:scale-110"
                 />
@@ -71,7 +71,7 @@ export default function Footer() {
                 target="_blank"
                 className="group relative p-3 rounded-full bg-green-900 dark:bg-gray-900 hover:bg-white transition duration-300"
               >
-                <Linkedin
+                <FaLinkedin
                   size={22}
                   className="text-gray-400 group-hover:text-black transition duration-300 group-hover:scale-110"
                 />
