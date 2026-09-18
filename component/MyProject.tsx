@@ -15,10 +15,10 @@ export default function MyProject() {
     },
     {
       id: 2,
-      title: "Lounge Managment System",
+      title: "Training Management System",
       
-      image: "/11902421_h_popup.jpg",
-      github: "https://github.com/meymu/portfolio",
+      image: "/training.webp",
+      github: "https://github.com/meymu/Training-Managment-System",
       
       tech: ["Next.js", "Tailwind","nodejs"],
       category: "Full Stack",
@@ -27,7 +27,7 @@ export default function MyProject() {
       id: 3,
       title: "Event Management System",
       image: "/eventMgmt.webp",
-      github: "https://github.com/meymu/Blackjack-game",
+      github: "https://github.com/meymu/event-managment-system",
     
       tech: ["NextJs", "nodeJs", "tailwind"],
       category: "full stack",

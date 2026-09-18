@@ -56,7 +56,7 @@ useEffect(() => {
       <div className="absolute inset-0 rounded-full bg-gradient-to-br from-pink-200 via-purple-200 to-blue-200 blur-6xl opacity-100 dark:bg-gradient-to-r from-pink-400 via-purple-400 to-yellow-400 dark:blur-2xl dark:opacity-50"></div>
 
       <img
-        src="/nextjsrewda.jpg"
+        src="/new web photo.jpg"
         alt="Rewda Ahmed"
         className="relative w-40 h-40 sm:w-52 sm:h-52 object-cover rounded-full border-4 border-white shadow-2xl"
       />

@@ -34,7 +34,7 @@ export default function About() {
 
   {/* Floating Image */}
   <Image
-    src="/nextjsrewda.jpg"
+    src="/new web photo.jpg"
     alt="Rewda Ahmed"
     width={400}
     height={400}
